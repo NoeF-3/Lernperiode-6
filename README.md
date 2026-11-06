@@ -47,7 +47,13 @@ Ich habe mich heute mit dem Modul 346v3 befasst. Spezifisch mit dem Internet Gat
 
 ### Planung 06.11.2026
 
+- [x] Speicherungsmethode optimieren
+
+### Tagesreflexion
+Ich konnte die Speichermethode leicht verbessern, jedoch werde ich nächstes mal nochmal schauen, da ich noch nicht komplett zufrieden damit bin. Mein Arbeitstempo war heute nicht sehr schnell, aber nicht furchtbar. Ich konzentrierte mich angemessen und arbeitete in einem dezenten Tempo
+
+### Planung 13.11.2026
+
 - [ ] Speicherungsmethode optimieren
 
 ### Tagesreflexion
-
