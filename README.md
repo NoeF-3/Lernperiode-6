@@ -57,3 +57,11 @@ Ich konnte die Speichermethode leicht verbessern, jedoch werde ich nächstes mal
 - [ ] Speicherungsmethode optimieren
 
 ### Tagesreflexion
+Ich habe am Modul 346v3 gearbeitet (NAT und SSA)
+Ich habe nicht sehr viel an den Aufgaben gearbeitet, da ich für eine lange Zeit den Input geschaut habe und auch ein wenig wegen einer Prüfung, die ich heute haben werde, abgelenkt war. Ansonsten war meine Arbeitsmoral meiner Meinung nach okay. Am Projekt arbeitete ich gewiss heute nich
+
+### Planung 20.11.2026
+
+- [ ] Speicherungsmethode optimieren
+
+### Tagesreflexion
