@@ -65,3 +65,10 @@ Ich habe nicht sehr viel an den Aufgaben gearbeitet, da ich für eine lange Zeit
 - [ ] Speicherungsmethode optimieren
 
 ### Tagesreflexion
+Ich habe an LA_RdsEinrichten gearbeitet. Ich kam okay voran. Ich nahm es jedoch ein wenig leichter, stresste mich nicht stark.
+
+### Planung 27.11.2026
+
+- [ ] Speicherungsmethode optimieren
+
+### Tagesreflexion
