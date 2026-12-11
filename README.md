@@ -76,8 +76,8 @@ Ich habe am Modul 346v3 gearbeitet und an der Projekt-LB von Modul 426. Ich konn
 
 ### Planung 04.12.2026
 
-- [ ] Speicherungsmethode optimieren
+- [x] Speicherungsmethode optimieren
 
 ### Tagesreflexion
-
+Es speichert nun alle Passwörter und Benutzernamen und überschreibt nicht mehr das ganze Dokument bei einer neuen Registrierung. Ich konnte heute vor allem am Anfang sehr gut arbeiten, gegen Mitte nahm das Arbeitstempo ab und gegen Ende ging es wieder hoch. Insgesamt war es ein guter ILA-Tag
 
